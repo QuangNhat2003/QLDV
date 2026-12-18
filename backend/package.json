@@ -1,0 +1,17 @@
+{
+  "name": "qldv-cscd-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "node --watch src/server.js", "start": "node src/server.js", "seed": "node src/seed-admin.js"},
+  "dependencies": {
+    "argon2": "^0.41.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-mysql-session": "^3.0.3",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "mysql2": "^3.12.0",
+    "zod": "^3.24.1"
+  }
+}

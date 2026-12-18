@@ -1,0 +1,25 @@
+# Chỉ khởi chạy MySQL cho môi trường phát triển trên chính máy tính này.
+# Cổng database chỉ bind vào loopback, không công khai ra mạng LAN.
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: qldv-cscd-mysql-dev
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:-qldv_cscd}
+      MYSQL_USER: ${DB_USER:-qldv_app}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in project root .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in project root .env}
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - qldv_mysql_data:/var/lib/mysql
+      - ./backend/database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-p${MYSQL_ROOT_PASSWORD}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+volumes:
+  qldv_mysql_data:
