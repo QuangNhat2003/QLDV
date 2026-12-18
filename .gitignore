@@ -8,3 +8,4 @@ frontend/dist/
 .DS_Store
 backend/logs/*.jsonl
 backend/private-uploads/
+database/

@@ -1,6 +1,0 @@
-FIX 7 - Nâng cấp từ Fix 6
-- Giao chung tự chọn mọi Chi đoàn trong danh sách Admin tải từ hệ thống, không hiện ô chọn. Giao riêng vẫn chọn từng Chi đoàn và nhập nội dung riêng. Mỗi Chi đoàn có hồ sơ độc lập.
-- Xuất danh sách CSV chuyển sang Quản lý đoàn viên, áp dụng bộ lọc Chi đoàn và tìm kiếm hiện tại. API giữ nguyên phân quyền.
-- Tích hợp mẫu Excel dropdown Chi Đoàn I và Chi Đoàn II đã cung cấp trước đó.
-Cập nhật: sao lưu, dừng ứng dụng, giải nén patch ghi đè vào thư mục dự án Fix 6, khởi động lại Backend và Frontend, Ctrl+F5. Không cần SQL hay npm mới.
-Kiểm tra: cú pháp JS và chuyển đổi TSX đạt; chưa kiểm thử MySQL hoặc trình duyệt thực tế.

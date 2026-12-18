@@ -1,4 +1,0 @@
-FIX 5 - Chuẩn hóa thông tin trống trong quản lý đoàn viên
-Cập nhật từ Fix 4. Sao lưu mã nguồn, dừng ứng dụng, giải nén patch ghi đè vào thư mục dự án. Khởi động lại backend/frontend, Ctrl+F5.
-Không cần migration SQL hoặc cài npm mới.
-Danh sách đoàn viên: NULL, ô trống, Không/khong (không phân biệt hoa thường), dấu gạch ngang hiển thị '-'. Xuất CSV danh sách đoàn viên: các giá trị này thành 'Không'. Giữ nguyên giá trị thực, ví dụ 0, A-, Không có nguyện vọng. Form ngày để trống nếu không có dữ liệu. API chuẩn hóa giá trị thiếu của trường hồ sơ tùy chọn về NULL khi lưu; không sửa hàng loạt dữ liệu cũ. Tên, chi đoàn và trạng thái vẫn theo quy tắc nghiệp vụ hiện hành.

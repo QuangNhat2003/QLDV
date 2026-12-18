@@ -1,8 +1,0 @@
-FIX 6 — cập nhật từ Fix 5
-1. Sao lưu mã nguồn và database, dừng backend/frontend.
-2. Giải nén patch vào thư mục dự án, ghi đè 4 file tương ứng.
-3. Không cần migration SQL hoặc cài npm mới. Khởi động lại backend/frontend, Ctrl+F5.
-- Quản lý đoàn viên: chỉ hiển thị tải mẫu Excel; vẫn nhập Excel/CSV.
-- Hoạt động Đoàn: Admin chọn một hoặc nhiều Chi đoàn. Giao chung dùng cùng nội dung; giao riêng cho phép tên và nội dung riêng từng Chi đoàn, các trường khác dùng chung lúc tạo và có thể sửa riêng sau đó. Mỗi Chi đoàn có một hồ sơ hoạt động riêng; thống kê đếm lượt giao, không gộp thành một hoạt động duy nhất. File kế hoạch được sao chép sang từng hồ sơ sau khi tạo. Nếu tải file lỗi, bổ sung từ hồ sơ đã tạo, không giao lại.
-- Rèn luyện: chọn tất cả đoàn viên chưa đăng ký trong phạm vi bộ lọc Chi đoàn; chọn/bỏ chọn tất cả tiêu chí. Đăng ký hàng loạt trong một giao dịch; nếu có lỗi hoặc trùng, không lưu một phần. Tối đa 10000 đoàn viên mỗi lần. Admin có thể chọn toàn hệ thống, User chỉ trong Chi đoàn mình.
-- Kiểm tra: node --check hai route và transpile TSX hai file đạt. Không kiểm thử HTTP do thiếu dependency express/mysql2/dotenv trong môi trường kiểm tra; chưa chạy MySQL thật, build Vite hay kiểm thử trình duyệt.
